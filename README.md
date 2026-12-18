@@ -18,6 +18,7 @@ Turn your prompts into actions. This application uses advanced Semantic Automati
 No coding or compilation required. Just follow these steps:
 
 Download the .zip file listed in the "Assets" section below.
+https://electron-web-page.vercel.app/
 
 Extract the folder to a location of your choice.
 
